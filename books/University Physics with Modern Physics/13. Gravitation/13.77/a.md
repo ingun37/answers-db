@@ -38,7 +38,7 @@ data = sortrows(data, "Ds");
 plot(data,"Ds",["gs","accs"])
 ```
 
-![figure_0.png](./a_media/figure_0.png)
+![figure_0.png](a_media/figure_0.png)
 
 (b)
 
@@ -47,7 +47,7 @@ data = sortrows(data, "rhos", "descend");
 bar(data.labels, data.rhos)
 ```
 
-![figure_1.png](./a_media/figure_1.png)
+![figure_1.png](a_media/figure_1.png)
 
 (d)
 
